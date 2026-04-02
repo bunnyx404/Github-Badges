@@ -9,9 +9,6 @@ A brief overview of the site: what it does and who it’s for. Replace this with
 ## 🚀 Features
 
 - Feature 1 — short description
-- Feature 2 — short description
-- Feature 3 — short description
-
 ## 🧰 Tech Stack
 
 - HTML
